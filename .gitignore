@@ -1,0 +1,9 @@
+node_modules/
+backend/venv/
+backend/.env
+__pycache__/
+*.pyc
+*.pyo
+*.db
+backend/kanzo.db
+.DS_Store
